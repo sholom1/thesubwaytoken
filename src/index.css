@@ -193,18 +193,17 @@ main {
   height: 176px;
 }
 
-.qr-placeholder {
+.socials {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
-  width: 176px;
-  height: 176px;
-  margin: 0 auto;
-  padding: 1rem;
-  border: 2px dashed var(--line);
-  border-radius: 0.5rem;
-  color: var(--text-dim);
-  background: var(--bg-raised);
+  gap: 2rem;
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .cta-button {
