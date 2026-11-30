@@ -6,10 +6,10 @@ export default function Location() {
     <section className="section">
       <h2>Next Stop: 541 Myrtle Ave</h2>
       <div className="station-sign">
-        <span className="bullet bullet-g" aria-hidden="true">
+        <span className="bullet bullet-g" role="img" aria-label="G train">
           G
         </span>
-        <span className="bus-pill" aria-hidden="true">
+        <span className="bus-pill" role="img" aria-label="B54 bus">
           B54
         </span>
         <address className="station-address">
@@ -18,7 +18,6 @@ export default function Location() {
           Brooklyn, NY 11205
         </address>
       </div>
-      <p>Reachable by the G train, the B54 bus, and other lines.</p>
       <a
         className="cta-button"
         href={DIRECTIONS_URL}
